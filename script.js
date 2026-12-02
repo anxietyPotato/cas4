@@ -12,7 +12,7 @@ else
     console.log("name or password is incorrect")
 }
 
-let userType = "gay";
+let userType = "Admin";
 
 if (userType === "Admin" ||  userType === "Moderator")
 {
@@ -22,4 +22,17 @@ else {
     console.log("you are User")
 }
 
-//4.12 natavi to predavanje
+let allowedTypes = ["Admin", "Moderator"];
+let typeCheck  = allowedTypes.includes(userType);
+
+if( typeCheck)
+{
+    console.log("you are administrator");
+}
+else
+{
+    console.log("you are not administrator");
+}
+
+let DayOfWeek = "Friday";
+
